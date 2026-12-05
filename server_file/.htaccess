@@ -1,0 +1,8 @@
+RewriteEngine On
+# API / 脚本 / 静态资源 / 上传文件 真实存在则直接服务
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+# /{5位} 交给前端单页入口
+RewriteRule ^([A-Za-z0-9]{5})/?$ /index.php [L,QSA]
+RewriteRule ^$ /index.php [L]

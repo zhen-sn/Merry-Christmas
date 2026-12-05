@@ -142,5 +142,3 @@ npm run build        # 生成 dist/
 React 19 · Three.js r181 · Vite 6 · PHP 8.2 · SQLite (PDO) · MediaPipe Hands · Web Audio API
 
 ---
-
-诛冬API交流群 QQ群：534440158
